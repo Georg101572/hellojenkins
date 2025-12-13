@@ -1,6 +1,7 @@
 # Лабораторная работа №2
 ## Яшкин Георг Анатольевич ПИ-430Б
 Авторизация на Jenkins-сервере и создание нового Item
+
 <img width="877" height="198" alt="image" src="https://github.com/user-attachments/assets/4091ac9b-4cc6-43c9-9e93-03c1732c2165" />
 
 Структура Jenkinsfile
